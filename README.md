@@ -2,12 +2,12 @@
 
 This repository summarizes four findings submitted for CVE assignment. The references below are the request identifiers recorded in the research notes; they are **not assigned CVE IDs**. Replace them with the official identifiers when available.
 
-| Finding | Weakness | Researcher CVSS 3.1 assessment |
-| --- | --- | --- |
-| Application resource read | CWE-22 | 7.5 (High) |
-| Operating system file read | CWE-22 | 8.6 (High) |
-| Order access control | CWE-639 | 6.5 (Medium) |
-| File upload validation | CWE-434 | 9.9 (Critical) |
+| Finding | Weakness | CAN | Researcher CVSS 3.1 assessment |
+| --- | --- | --- | --- |
+| Local File Inclusion (LFI) - getResource | CWE-22 | CAN-2026-2030725 | 7.5 (High) |
+| Local File Inclusion (LFI) - file | CWE-22 | CAN-2026-2031991 | 8.6 (High) |
+| Insecure Direct Object Reference (IDOR) | CWE-639 | CAN-2026-2030726 | 6.5 (Medium) |
+| Unrestricted File Upload leading to Remote Code Execution | CWE-434 | CAN-2026-2031992 | 9.9 (Critical) |
 
 ## Local File Inclusion (LFI) - getResource
 
