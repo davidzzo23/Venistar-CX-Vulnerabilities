@@ -11,7 +11,7 @@ This repository summarizes four findings submitted for CVE assignment. The refer
 
 ## Local File Inclusion (LFI) - getResource
 
-TA Local File Inclusion (LFI) vulnerability in the `/ACX/getResource` endpoint of Venistar CX allows unauthenticated remote attackers to read arbitrary files and enumerate directory contents within the web application root via a crafted HTTP request.
+A Local File Inclusion (LFI) vulnerability in the `/ACX/getResource` endpoint of Venistar CX allows unauthenticated remote attackers to read arbitrary files and enumerate directory contents within the web application root via a crafted HTTP request.
 
 **Severity assessment:** `CVSS:3.1/AV:N/AC:L/PR:N/UI:N/S:U/C:H/I:N/A:N`.
 
